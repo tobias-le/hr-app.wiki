@@ -9,7 +9,7 @@
 ## How to create PRs
 1. create a branch (feature/.., hotfix/.., deployment/.. etc.)
 2. commit your changes
-3. create a PR (either using Pull Requests page or in Code page using GitHub hint)
+3. create a PR (either using Pull Requests page or in Code page using GitHub hint) <br>
 > base branch is the one you want to merge your branch into
 > your branch should be in the compare one
 4. note that you can only merge YOUR branches into TEST branch
