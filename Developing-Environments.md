@@ -21,7 +21,7 @@
 - You do not have any permissions to delete or force push
 
 ### Test branch/environment
-- You can merge your branches into this branch
+- You can merge all unprotected branches into this branch
 - This branch has no restrictions
 
 ### Pre-prod branch/environment
