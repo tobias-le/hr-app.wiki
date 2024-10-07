@@ -1,10 +1,14 @@
 # Orientation
 
+## Most important info: 
 **Branches**
 
 1. test
 2. pre-prod
 3. main (== production)
+
+**Databases:**
+Each environment has it's own DB. So beware of this when you will be testing your changes.
 
 ## How to create PRs
 1. create a branch (feature/.., hotfix/.., deployment/.. etc.)
