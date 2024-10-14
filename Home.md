@@ -18,6 +18,8 @@ Our HR application aims to streamline and enhance the efficiency of human resour
   - [Business Analysis Document](https://docs.google.com/document/d/1bQoqMTRnwHKoVVochM2SSqr6QKjan1fLbR93vV4mFBM/edit?usp=sharing)<br>
 - **Architecture**
   - [Architecture Rough Outline](https://excalidraw.com/#room=9b25b73eb812c9657a31,QNSkSIgs8gEl6T1MqnuTHw)
+- **Project Plan**
+  - [Project Plan](https://docs.google.com/document/d/1SObuP6lqQXE-K9QRw0VSErh0WDptRteUSWPqGwxoSyQ/edit?usp=sharing)
 
 ## Communication
 
