@@ -15,11 +15,18 @@ Our HR application aims to streamline and enhance the efficiency of human resour
 ## Documentation
 
 - **Business Analysis**
-  - [Business Analysis Document](https://docs.google.com/document/d/1bQoqMTRnwHKoVVochM2SSqr6QKjan1fLbR93vV4mFBM/edit?usp=sharing)<br>
+  - [Business Analysis: Initial Reqs](https://docs.google.com/document/d/1bQoqMTRnwHKoVVochM2SSqr6QKjan1fLbR93vV4mFBM/edit?usp=sharing)<br>
 - **Architecture**
   - [Architecture Rough Outline](https://excalidraw.com/#room=9b25b73eb812c9657a31,QNSkSIgs8gEl6T1MqnuTHw)
 - **Project Plan**
   - [Project Plan](https://docs.google.com/document/d/1SObuP6lqQXE-K9QRw0VSErh0WDptRteUSWPqGwxoSyQ/edit?usp=sharing)
+
+## Matyas's Analysis Outputs
+- [Business Analysis for HR System](https://docs.google.com/document/d/1xHbfSJBIoPUUOKfOOXkOBJm_dKDYAVSQzsNUjV3f0J8/edit?usp=sharing)
+- [Feature Analysis: Project and Their Assignment](https://docs.google.com/document/d/1pFABaquhJUMJXX3-COksyCNi5YKbAxs1enH7Gg7PIoM/edit?usp=sharing)
+- [Feature Analysis: Assigning Employees to and From Departments](https://docs.google.com/document/d/1PtHRWP1lxpq9vMQilqg7hJRvXvN3gMLQXDgDs1LkiAg/edit?usp=sharing)
+- [Leave Request Process](https://github.com/user-attachments/assets/7b0366a6-3116-4c75-a958-36207e56fcf3)
+
 
 ## Communication
 
