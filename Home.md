@@ -22,10 +22,11 @@ Our HR application aims to streamline and enhance the efficiency of human resour
   - [Project Plan](https://docs.google.com/document/d/1SObuP6lqQXE-K9QRw0VSErh0WDptRteUSWPqGwxoSyQ/edit?usp=sharing)
 
 ## Matyas's Analysis Outputs
-- [Business Analysis for HR System](https://docs.google.com/document/d/1xHbfSJBIoPUUOKfOOXkOBJm_dKDYAVSQzsNUjV3f0J8/edit?usp=sharing)
-- [Feature Analysis: Project and Their Assignment](https://docs.google.com/document/d/1pFABaquhJUMJXX3-COksyCNi5YKbAxs1enH7Gg7PIoM/edit?usp=sharing)
-- [Feature Analysis: Assigning Employees to and From Departments](https://docs.google.com/document/d/1PtHRWP1lxpq9vMQilqg7hJRvXvN3gMLQXDgDs1LkiAg/edit?usp=sharing)
+- [Business Analysis for HR System](https://docs.google.com/document/d/1xHbfSJBIoPUUOKfOOXkOBJm_dKDYAVSQzsNUjV3f0J8)
+- [Feature Analysis: Projects and Their Assignment](https://docs.google.com/document/d/1pFABaquhJUMJXX3-COksyCNi5YKbAxs1enH7Gg7PIoM)
+- [Feature Analysis: Assigning Employees to and from Departments](https://docs.google.com/document/d/1PtHRWP1lxpq9vMQilqg7hJRvXvN3gMLQXDgDs1LkiAg)
 - [Leave Request Process](https://github.com/user-attachments/assets/7b0366a6-3116-4c75-a958-36207e56fcf3)
+- [Department and Leave Model](https://docs.google.com/document/d/1xfbxcXXlS6l4NAllrWeU7UeSsJRW3PEVSv-o-fXDnyA)
 
 
 ## Communication
